@@ -1,10 +1,5 @@
 # Swasthya Bharat - Complete Indian Health & Wellness Website
 
-![Swasthya Bharat](https://img.shields.io/badge/Status-Active-brightgreen)
-![React](https://img.shields.io/badge/React-18.3.1-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.5.3-blue)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4.1-38B2AC)
-
 **स्वास्थ्य भारत** - A modern web application dedicated to promoting Indian wellness traditions, holistic health practices, and mental harmony through ancient wisdom.
 
 ##  Overview
@@ -71,7 +66,7 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/parmarharsh1909/IHWP-project.git
    cd project
    ```
 
